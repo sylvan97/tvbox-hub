@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 02:09:27",
+  "last_updated": "2026-12-06 01:20:17",
   "total": 6,
   "results": [
     {
@@ -7,48 +7,48 @@
       "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 90,
-      "check_time": "2026-12-05 02:09:25"
-    },
-    {
-      "name": "📦 Qist 开源维护整合仓",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 102,
-      "check_time": "2026-12-05 02:09:25"
-    },
-    {
-      "name": "☁️ 高天流云 精选配置仓",
-      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 126,
-      "check_time": "2026-12-05 02:09:25"
+      "latency_ms": 53,
+      "check_time": "2026-12-06 01:20:14"
     },
     {
       "name": "🍚 饭太硬 官方主力线",
       "url": "http://xn--sss604efuw.top/tv",
       "status": "online",
       "code": 200,
-      "latency_ms": 246,
-      "check_time": "2026-12-05 02:09:25"
+      "latency_ms": 70,
+      "check_time": "2026-12-06 01:20:14"
+    },
+    {
+      "name": "📦 Qist 开源维护整合仓",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+      "status": "online",
+      "code": 200,
+      "latency_ms": 74,
+      "check_time": "2026-12-06 01:20:14"
+    },
+    {
+      "name": "☁️ 高天流云 精选配置仓",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+      "status": "online",
+      "code": 200,
+      "latency_ms": 80,
+      "check_time": "2026-12-06 01:20:14"
     },
     {
       "name": "🐱 肥猫 官方主力线",
       "url": "http://xn--z7x900a.live",
       "status": "online",
       "code": 200,
-      "latency_ms": 667,
-      "check_time": "2026-12-05 02:09:25"
+      "latency_ms": 429,
+      "check_time": "2026-12-06 01:20:15"
     },
     {
       "name": "🚗 运输车 聚合专线",
       "url": "https://weixine.net/ysc.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 2727,
-      "check_time": "2026-12-05 02:09:27"
+      "latency_ms": 2418,
+      "check_time": "2026-12-06 01:20:17"
     }
   ]
 }
