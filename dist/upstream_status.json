@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 01:35:49",
+  "last_updated": "2026-12-08 06:36:09",
   "total": 6,
   "results": [
     {
@@ -7,48 +7,48 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 64,
-      "check_time": "2026-12-07 01:35:47"
-    },
-    {
-      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
-      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 71,
-      "check_time": "2026-12-07 01:35:47"
+      "latency_ms": 113,
+      "check_time": "2026-12-08 06:36:07"
     },
     {
       "name": "☁️ 高天流云 精选配置仓",
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 100,
-      "check_time": "2026-12-07 01:35:47"
+      "latency_ms": 134,
+      "check_time": "2026-12-08 06:36:07"
+    },
+    {
+      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
+      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
+      "status": "online",
+      "code": 200,
+      "latency_ms": 141,
+      "check_time": "2026-12-08 06:36:07"
     },
     {
       "name": "🍚 饭太硬 官方主力线",
       "url": "http://xn--sss604efuw.top/tv",
       "status": "online",
       "code": 200,
-      "latency_ms": 174,
-      "check_time": "2026-12-07 01:35:47"
+      "latency_ms": 278,
+      "check_time": "2026-12-08 06:36:07"
     },
     {
       "name": "🐱 肥猫 官方主力线",
       "url": "http://xn--z7x900a.live",
       "status": "online",
       "code": 200,
-      "latency_ms": 597,
-      "check_time": "2026-12-07 01:35:47"
+      "latency_ms": 344,
+      "check_time": "2026-12-08 06:36:07"
     },
     {
       "name": "🚗 运输车 聚合专线",
       "url": "https://weixine.net/ysc.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 2357,
-      "check_time": "2026-12-07 01:35:49"
+      "latency_ms": 2458,
+      "check_time": "2026-12-08 06:36:09"
     }
   ]
 }
