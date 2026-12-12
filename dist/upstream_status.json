@@ -1,54 +1,54 @@
 {
-  "last_updated": "2026-12-11 09:55:08",
+  "last_updated": "2026-12-12 10:21:25",
   "total": 6,
   "results": [
-    {
-      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
-      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 97,
-      "check_time": "2026-12-11 09:55:05"
-    },
     {
       "name": "☁️ 高天流云 精选配置仓",
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 114,
-      "check_time": "2026-12-11 09:55:05"
+      "latency_ms": 39,
+      "check_time": "2026-12-12 10:21:22"
     },
     {
       "name": "📦 Qist 开源维护整合仓",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 127,
-      "check_time": "2026-12-11 09:55:05"
+      "latency_ms": 56,
+      "check_time": "2026-12-12 10:21:22"
+    },
+    {
+      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
+      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
+      "status": "online",
+      "code": 200,
+      "latency_ms": 62,
+      "check_time": "2026-12-12 10:21:22"
     },
     {
       "name": "🍚 饭太硬 官方主力线",
       "url": "http://xn--sss604efuw.top/tv",
       "status": "online",
       "code": 200,
-      "latency_ms": 269,
-      "check_time": "2026-12-11 09:55:05"
+      "latency_ms": 275,
+      "check_time": "2026-12-12 10:21:22"
     },
     {
       "name": "🐱 肥猫 官方主力线",
       "url": "http://xn--z7x900a.live",
       "status": "online",
       "code": 200,
-      "latency_ms": 589,
-      "check_time": "2026-12-11 09:55:05"
+      "latency_ms": 411,
+      "check_time": "2026-12-12 10:21:22"
     },
     {
       "name": "🚗 运输车 聚合专线",
       "url": "https://weixine.net/ysc.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 3144,
-      "check_time": "2026-12-11 09:55:08"
+      "latency_ms": 3242,
+      "check_time": "2026-12-12 10:21:25"
     }
   ]
 }
