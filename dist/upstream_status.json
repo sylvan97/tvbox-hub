@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 10:21:25",
+  "last_updated": "2026-12-13 08:18:09",
   "total": 6,
   "results": [
     {
@@ -7,48 +7,48 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 39,
-      "check_time": "2026-12-12 10:21:22"
+      "latency_ms": 94,
+      "check_time": "2026-12-13 08:17:58"
     },
     {
       "name": "📦 Qist 开源维护整合仓",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
       "status": "online",
       "code": 200,
-      "latency_ms": 56,
-      "check_time": "2026-12-12 10:21:22"
-    },
-    {
-      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
-      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 62,
-      "check_time": "2026-12-12 10:21:22"
+      "latency_ms": 99,
+      "check_time": "2026-12-13 08:17:58"
     },
     {
       "name": "🍚 饭太硬 官方主力线",
       "url": "http://xn--sss604efuw.top/tv",
       "status": "online",
       "code": 200,
-      "latency_ms": 275,
-      "check_time": "2026-12-12 10:21:22"
+      "latency_ms": 141,
+      "check_time": "2026-12-13 08:17:58"
+    },
+    {
+      "name": "🚀 TVBox-Hub 纯净电视精选主仓 (本地镜像维护)",
+      "url": "https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/index.json",
+      "status": "online",
+      "code": 200,
+      "latency_ms": 290,
+      "check_time": "2026-12-13 08:17:58"
     },
     {
       "name": "🐱 肥猫 官方主力线",
       "url": "http://xn--z7x900a.live",
       "status": "online",
       "code": 200,
-      "latency_ms": 411,
-      "check_time": "2026-12-12 10:21:22"
+      "latency_ms": 451,
+      "check_time": "2026-12-13 08:17:59"
     },
     {
       "name": "🚗 运输车 聚合专线",
       "url": "https://weixine.net/ysc.json",
-      "status": "online",
-      "code": 200,
-      "latency_ms": 3242,
-      "check_time": "2026-12-12 10:21:25"
+      "status": "offline",
+      "error": "The read operation timed out",
+      "latency_ms": 10841,
+      "check_time": "2026-12-13 08:18:09"
     }
   ]
 }
